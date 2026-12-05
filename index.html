@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamro School Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shree Saraswati Secondary School</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#notices">Notices</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Our School</h2>
+        <p>Quality Education for +2 Science & Management</p>
+        <button onclick="showAlert()">Admission Open 2083</button>
+    </section>
+
+    <section id="about">
+        <h2>About Our School</h2>
+        <p>Hamro school ma Class 1 dekhi +2 samma padhai huncha. Computer lab, science lab, ra library ko ramro byawastha cha.</p>
+    </section>
+
+    <section id="gallery">
+        <h2>School Photo Gallery</h2>
+        <div class="gallery-grid">
+            <div class="photo-card">
+                <img src="https://unsplash.com" alt="Classroom" onclick="openImage(this)">
+                <p>Modern Classroom</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://unsplash.com" alt="Computer Lab" onclick="openImage(this)">
+                <p>Computer Lab</p>
+            </div>
+            <div class="photo-card">
+                <img src="https://unsplash.com" alt="Library" onclick="openImage(this)">
+                <p>School Library</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="notices">
+        <h2>Latest Notices</h2>
+        <ul>
+            <li>Baisakh 15 gate dekhi Class 11 ko naya session suru hunecha.</li>
+            <li>Annual Sports Week ra Science Exhibition arko mahina hudai cha.</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Location: Pokhara, Nepal</p>
+        <p>Phone: 061-520000</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
